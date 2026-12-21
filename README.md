@@ -41,4 +41,4 @@ I'm working towards developing my skills and gaining professional experience in 
 
 ## Let's Connect
 
-GitHub: [Your GitHub Profile URL]
+GitHub: [https://avatars.githubusercontent.com/u/372005346?s=400&v=4]
