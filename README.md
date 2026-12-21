@@ -41,4 +41,4 @@ I'm working towards developing my skills and gaining professional experience in 
 
 ## Let's Connect
 
-GitHub: [https://avatars.githubusercontent.com/u/372005346?s=400&v=4]
+GitHub: [https://github.com/sesihlembiza08-ux/sesihlembiza08-ux/tree/main]
